@@ -1,0 +1,8 @@
+streamlit>=1.35
+transformers>=4.40
+torch
+sentencepiece
+trafilatura>=1.8
+requests>=2.31
+beautifulsoup4>=4.12
+gTTS>=2.5
